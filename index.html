@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Vibes - Autocuidado & Maquiagem</title>
+    <style>
+        /* Estilos Gerais e Fundo Rosa */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffe5ec; /* Rosa claro */
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #ffb3c6; /* Rosa médio */
+            padding: 25px;
+            text-align: center;
+            border-bottom: 3px solid #ff85a2;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #fff;
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            color: #fff;
+            font-style: italic;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #ff85a2;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #f15bb5;
+            border-radius: 5px;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Seções */
+        .section {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .section {
+                flex-direction: row;
+                align-items: center;
+            }
+            .section:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+            .section-text {
+                flex: 1;
+            }
+            .section-img {
+                flex: 1;
+                text-align: center;
+            }
+        }
+
+        h2 {
+            color: #ff477e;
+            margin-top: 0;
+        }
+
+        /* Imagens Ilustrativas */
+        .section-img img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #ffb3c6;
+            text-align: center;
+            padding: 15px;
+            color: white;
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily Vibes</h1>
+        <p>Seu espaço diário de autocuidado, beleza e bem-estar</p>
+    </header>
+
+    <nav>
+        <a href="#autocuidado">Autocuidado</a>
+        <a href="#rotina">Rotina de Skin Care</a>
+        <a href="#maquiagem">Maquiagem</a>
+    </nav>
+
+    <div class="container">
+
+        <div id="autocuidado" class="section">
+            <div class="section-text">
+                <h2>Autocuidado</h2>
+                <p>Autocuidado vai muito além da estética. É tirar um tempo para ouvir o seu corpo, descansar a mente e fazer o que te faz bem. Seja lendo um livro, tomando um chá quentinho ou praticando um hobby, cuide de você todos os dias.</p>
+            </div>
+            <div class="section-img">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&auto=format&fit=crop&q=60" alt="Momento de relaxamento e autocuidado">
+            </div>
+        </div>
+
+        <div id="rotina" class="section">
+            <div class="section-text">
+                <h2>Rotina de Skincare</h2>
+                <p>Manter a pele saudável é um ato de amor próprio. Uma rotina básica e eficiente consiste em:</p>
+                <ul>
+                    <li><strong>Limpar:</strong> Remover as impurezas com um sabonete ideal para seu tipo de pele.</li>
+                    <li><strong>Hidratar:</strong> Devolver a água e os nutrientes essenciais para o rosto.</li>
+                    <li><strong>Proteger:</strong> O protetor solar é indispensável, mesmo em dias nublados!</li>
+                </ul>
+            </div>
+            <div class="section-img">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&auto=format&fit=crop&q=60" alt="Produtos de cuidados com a pele">
+            </div>
+        </div>
+
+        <div id="maquiagem" class="section">
+            <div class="section-text">
+                <h2>Maquiagem & Expressão</h2>
+                <p>A maquiagem é uma ferramenta incrível para realçar sua beleza natural e expressar sua personalidade. Seja uma produção leve para o dia a dia ("make nada") ou um visual super glamouroso, o importante é você se sentir bem e confiante.</p>
+            </div>
+            <div class="section-img">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop&q=60" alt="Pincéis e paleta de maquiagem">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Daily Vibes - Feito com amor e autocuidado.</p>
+    </footer>
+
+</body>
+</html>
